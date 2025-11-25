@@ -1,0 +1,12 @@
+import math
+
+A, B, C, D = map(int, input().split())
+
+# Compare using logarithms
+left = B * math.log(A)
+right = D * math.log(C)
+
+if left > right:
+    print("YES")
+else:
+    print("NO")
